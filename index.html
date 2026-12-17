@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Muragwa Benjamin — Web Developer &amp; Videographer</title>
+  <meta
+    name="description"
+    content="Portfolio of Muragwa Benjamin, a professional Web Developer and Videographer crafting modern interactive websites, 3D web experiences, and cinematic visual storytelling."
+  />
+  <meta
+    name="keywords"
+    content="Muragwa Benjamin, Web Developer, Videographer, Frontend Developer, Video Production, Cinematography, Three.js, GSAP, Portfolio, Kenya"
+  />
+  <meta name="author" content="Muragwa Benjamin" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muragwa Benjamin — Web Developer &amp; Videographer" />
+  <meta
+    property="og:description"
+    content="Modern web development, interactive 3D digital solutions, and cinematic videography by Muragwa Benjamin."
+  />
+  <meta property="og:image" content="assets/images/creative-3d.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muragwa Benjamin — Web Developer &amp; Videographer" />
+  <meta
+    name="twitter:description"
+    content="Modern web development, interactive 3D digital solutions, and cinematic videography."
+  />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='white'%3EMB%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Muragwa Benjamin",
+      "jobTitle": "Web Developer & Videographer",
+      "description": "Professional Web Developer and Videographer specializing in responsive frontend architecture, 3D web experiences, cinematography, and visual storytelling.",
+      "email": "mailto:muragwabenny@gmail.com",
+      "knowsAbout": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive Web Design",
+        "Frontend Development",
+        "Three.js",
+        "Video Editing",
+        "Cinematography",
+        "Storytelling",
+        "Content Creation",
+        "Video Production"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Professional Loading Screen -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mark">
+        <span class="preloader-ring"></span>
+        <span class="preloader-monogram">MB</span>
+      </div>
+      <div class="preloader-meta">
+        <span class="preloader-label">MURAGWA BENJAMIN</span>
+        <span id="preloader-percent" class="preloader-percent">0%</span>
+      </div>
+      <div class="preloader-bar">
+        <div id="preloader-progress" class="preloader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Interactive Navigation -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Muragwa Benjamin Home">
+        <span class="brand-badge" aria-hidden="true">MB</span>
+        <span class="brand-text">
+          <span class="brand-name">MURAGWA BENJAMIN</span>
+          <span class="brand-role">Dev &amp; Visual Studio</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn theme-toggle"
+          type="button"
+          aria-label="Toggle dark and light mode"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Let&rsquo;s Talk</a>
+
+        <button
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link" data-section="home">01. Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about">02. About Me</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills">03. Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects">04. Projects</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-section="services">05. Services</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact">06. Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-nav-footer">
+        <a href="#contact" class="btn btn-primary btn-full mobile-cta">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section">
+      <!-- Interactive 3D Canvas -->
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-ambient" aria-hidden="true">
+        <span class="ambient-orb orb-1"></span>
+        <span class="ambient-orb orb-2"></span>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge hero-reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for Freelance &amp; Creative Collaborations</span>
+          </div>
+
+          <h1 class="hero-title hero-reveal">
+            <span class="hero-greeting">Hello, I&rsquo;m</span>
+            <span class="hero-name">MURAGWA BENJAMIN</span>
+          </h1>
+
+          <p class="hero-subtitle hero-reveal">
+            <span class="role-highlight">Web Developer</span>
+            <span class="role-divider" aria-hidden="true">|</span>
+            <span class="role-highlight-alt">Videographer</span>
+          </p>
+
+          <p class="hero-intro hero-reveal">
+            I engineer high-performing, interactive web applications and craft cinematic visual stories—blending clean frontend code, futuristic 3D motion, and intentional filmmaking for ambitious brands.
+          </p>
+
+          <div class="hero-actions hero-reveal">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>View My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass btn-lg">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics hero-reveal">
+            <div class="metric-pill glass-card">
+              <span class="metric-value">Web &amp; 3D</span>
+              <span class="metric-label">Interactive Frontend</span>
+            </div>
+            <div class="metric-pill glass-card">
+              <span class="metric-value">4K Cinema</span>
+              <span class="metric-label">Production &amp; Editing</span>
+            </div>
+            <div class="metric-pill glass-card">
+              <span class="metric-value">End-to-End</span>
+              <span class="metric-label">Digital Brand Craft</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Interaction Cue -->
+        <div class="hero-3d-cue hero-reveal" aria-hidden="true">
+          <div class="cue-glass">
+            <span class="cue-icon">3D</span>
+            <span class="cue-text">Interactive WebGL Object &mdash; Move cursor to orbit</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Where Engineering Precision Meets Cinematic Storytelling</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Portrait Card -->
+          <div class="about-portrait-col gs-reveal">
+            <div class="portrait-frame glass-card">
+              <div class="portrait-image-wrap">
+                <img
+                  src="assets/images/portrait.jpg"
+                  alt="Portrait of Muragwa Benjamin, Web Developer and Videographer"
+                  class="portrait-img"
+                  loading="lazy"
+                />
+                <div class="portrait-overlay-gradient" aria-hidden="true"></div>
+              </div>
+              <div class="portrait-badge glass-card">
+                <span class="portrait-badge-title">Muragwa Benjamin</span>
+                <span class="portrait-badge-sub">Web Developer &bull; Videographer</span>
+              </div>
+              <div class="portrait-corner top-left" aria-hidden="true"></div>
+              <div class="portrait-corner bottom-right" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- Narrative Content -->
+          <div class="about-text-col">
+            <div class="about-lead gs-reveal">
+              <p>
+                I&rsquo;m <strong>Muragwa Benjamin</strong>, a multidisciplinary Web Developer and Videographer dedicated to building digital products and visual narratives that capture attention and inspire action.
+              </p>
+            </div>
+
+            <div class="about-details gs-reveal">
+              <div class="about-block">
+                <h3>Creative Journey &amp; Background</h3>
+                <p>
+                  My journey began at the intersection of curiosity and craft—writing clean lines of HTML, CSS, and JavaScript by day while exploring camera framing, lighting, and narrative editing behind the lens. Over time, those two worlds merged into a single creative philosophy: whether someone is navigating a web interface or watching a sixty-second film, every frame and interaction should feel effortless, purposeful, and memorable.
+                </p>
+              </div>
+
+              <div class="about-block">
+                <h3>Passion for Technology &amp; Visual Storytelling</h3>
+                <p>
+                  From building community fintech and e-commerce platforms to directing crisp commercial video productions, I thrive on solving real problems with modern web technologies, Three.js 3D motion, and cinema-grade storytelling. I believe the strongest brands don&rsquo;t separate technology from emotion—they unite both.
+                </p>
+              </div>
+            </div>
+
+            <div class="about-pillars gs-reveal">
+              <div class="pillar-item glass-card">
+                <span class="pillar-num">01</span>
+                <div>
+                  <h4>Technical Rigor</h4>
+                  <p>Semantic code, fast load times, and responsive cross-device UX.</p>
+                </div>
+              </div>
+              <div class="pillar-item glass-card">
+                <span class="pillar-num">02</span>
+                <div>
+                  <h4>Visual Direction</h4>
+                  <p>Story-first cinematography, clean color grading, and dynamic pacing.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-cta gs-reveal">
+              <a href="#projects" class="btn btn-primary">Explore Selected Work</a>
+              <a href="#contact" class="btn btn-outline">Discuss a Collaboration</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header centered gs-reveal">
+          <span class="section-eyebrow">02 / Capabilities &amp; Craft</span>
+          <h2 class="section-title">Dual-Discipline Skill Set</h2>
+          <p class="section-subtitle">
+            Combining modern frontend engineering with end-to-end video production to deliver cohesive digital brand experiences.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Web Development Pillar -->
+          <article class="skill-pillar glass-card gs-reveal">
+            <div class="skill-pillar-header">
+              <div class="skill-icon-box accent-indigo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                  <line x1="14" y1="4" x2="10" y2="20"></line>
+                </svg>
+              </div>
+              <div>
+                <span class="skill-category-tag">Engineering &amp; UI</span>
+                <h3>Web Development</h3>
+              </div>
+            </div>
+
+            <p class="skill-pillar-desc">
+              Architecting accessible, high-speed, responsive web applications with crisp design systems, fluid motion, and interactive 3D graphics.
+            </p>
+
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-level">Semantic &amp; SEO-Ready</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-width="96"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-level">Modern Grid, Glassmorphism &amp; Motion</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-width="94"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-level">ES6+, DOM, Three.js &amp; GSAP</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-width="92"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Responsive Web Design</span>
+                  <span class="skill-level">Mobile-First Fluid Layouts</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-width="95"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Frontend Development</span>
+                  <span class="skill-level">Interactive UI &amp; Web Performance</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill" data-width="93"></span></div>
+              </li>
+            </ul>
+
+            <div class="skill-tags">
+              <span>Three.js</span>
+              <span>GSAP</span>
+              <span>UI Architecture</span>
+              <span>Accessibility</span>
+              <span>Performance</span>
+            </div>
+          </article>
+
+          <!-- Videography Pillar -->
+          <article class="skill-pillar glass-card gs-reveal">
+            <div class="skill-pillar-header">
+              <div class="skill-icon-box accent-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                </svg>
+              </div>
+              <div>
+                <span class="skill-category-tag">Cinema &amp; Narrative</span>
+                <h3>Videography</h3>
+              </div>
+            </div>
+
+            <p class="skill-pillar-desc">
+              Directing, shooting, and editing compelling visual stories—from commercial brand spots and documentaries to high-retention social content.
+            </p>
+
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Video Editing</span>
+                  <span class="skill-level">Rhythm, Color Grading &amp; Sound</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill cyan" data-width="95"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Cinematography</span>
+                  <span class="skill-level">Lighting, Framing &amp; Gimbal Motion</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill cyan" data-width="93"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Storytelling</span>
+                  <span class="skill-level">Narrative Arc &amp; Brand Emotion</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill cyan" data-width="94"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Content Creation</span>
+                  <span class="skill-level">Multi-Platform Digital Campaigns</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill cyan" data-width="92"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-name">Video Production</span>
+                  <span class="skill-level">Pre-Production to Final Delivery</span>
+                </div>
+                <div class="skill-track"><span class="skill-fill cyan" data-width="91"></span></div>
+              </li>
+            </ul>
+
+            <div class="skill-tags">
+              <span>4K Production</span>
+              <span>Color Grading</span>
+              <span>Sound Design</span>
+              <span>Motion Graphics</span>
+              <span>Directing</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS / PORTFOLIO SECTION ==================== -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <div>
+            <span class="section-eyebrow">03 / Selected Portfolio</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <p class="section-subtitle">
+            A curated collection of web applications, video productions, and interactive digital experiences.
+          </p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="project-filters gs-reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All Work</button>
+          <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Web Development</button>
+          <button class="filter-btn" type="button" data-filter="video" role="tab" aria-selected="false">Video Production</button>
+          <button class="filter-btn" type="button" data-filter="creative" role="tab" aria-selected="false">Creative Digital</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: Chama Yangu (Web) -->
+          <article class="project-card glass-card gs-reveal" data-category="web" data-project-id="chama-yangu">
+            <div class="project-media">
+              <img
+                src="my sample projects/sample1.jpeg"
+                alt="Chama Yangu group savings and M-Pesa contributions web platform"
+                loading="lazy"
+              />
+              <span class="project-badge">Web Development</span>
+              <div class="project-hover-overlay">
+                <button type="button" class="btn btn-sm btn-primary open-project-btn" data-project-id="chama-yangu">
+                  Quick Preview
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Fintech Web App</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">Chama Yangu</h3>
+              <p class="project-desc">
+                Transparent group savings, loans, and instant Safaricom M-Pesa STK Push contribution platform with verified ledgers and treasurer audit protection.
+              </p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>M-Pesa UX</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="project-link-btn open-project-btn" data-project-id="chama-yangu">
+                  <span>Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="#contact" class="project-link-secondary" data-service="Website Design and Development">Request Similar</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: LearnHub (Web) -->
+          <article class="project-card glass-card gs-reveal" data-category="web" data-project-id="learnhub">
+            <div class="project-media">
+              <img
+                src="my sample projects/sample2.jpeg"
+                alt="LearnHub online learning platform interface"
+                loading="lazy"
+              />
+              <span class="project-badge">Web Development</span>
+              <div class="project-hover-overlay">
+                <button type="button" class="btn btn-sm btn-primary open-project-btn" data-project-id="learnhub">
+                  Quick Preview
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>EdTech Platform</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">LearnHub</h3>
+              <p class="project-desc">
+                Future-ready online learning platform featuring a responsive course catalog, real-time learner progress widgets, and dual theme switching.
+              </p>
+              <div class="project-tech">
+                <span>Frontend Dev</span>
+                <span>Responsive UI</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="project-link-btn open-project-btn" data-project-id="learnhub">
+                  <span>Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="#contact" class="project-link-secondary" data-service="Responsive Website Development">Request Similar</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Masai Shop (Web) -->
+          <article class="project-card glass-card gs-reveal" data-category="web" data-project-id="masai-shop">
+            <div class="project-media">
+              <img
+                src="my sample projects/sample3.jpeg"
+                alt="Masai Shop multi-category Kenyan e-commerce storefront"
+                loading="lazy"
+              />
+              <span class="project-badge">Web Development</span>
+              <div class="project-hover-overlay">
+                <button type="button" class="btn btn-sm btn-primary open-project-btn" data-project-id="masai-shop">
+                  Quick Preview
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>E-Commerce</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">Masai Shop</h3>
+              <p class="project-desc">
+                Editorial Kenyan e-commerce experience built for fast multi-category product discovery, live search filtering, and streamlined basket checkout.
+              </p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3 Grid</span>
+                <span>Interactive Cart</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="project-link-btn open-project-btn" data-project-id="masai-shop">
+                  <span>Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="#contact" class="project-link-secondary" data-service="Website Design and Development">Request Similar</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Nairobi After Hours (Video Production) -->
+          <article class="project-card glass-card gs-reveal" data-category="video" data-project-id="nairobi-after-hours">
+            <div class="project-media">
+              <img
+                src="assets/images/video-nairobi.jpg"
+                alt="Nairobi After Hours commercial cinematography film frame"
+                loading="lazy"
+              />
+              <span class="project-badge badge-cyan">Video Production</span>
+              <div class="project-hover-overlay">
+                <button type="button" class="btn btn-sm btn-primary open-project-btn" data-project-id="nairobi-after-hours">
+                  Watch Breakdown
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Commercial Film</span>
+                <span>4K 60fps</span>
+              </div>
+              <h3 class="project-title">Nairobi After Hours</h3>
+              <p class="project-desc">
+                High-energy urban lifestyle and architectural brand film combining stabilized gimbal sequences, custom teal-amber grading, and rhythmic sound design.
+              </p>
+              <div class="project-tech">
+                <span>Cinematography</span>
+                <span>Color Grading</span>
+                <span>Sound Design</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="project-link-btn open-project-btn" data-project-id="nairobi-after-hours">
+                  <span>Production Notes</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="#contact" class="project-link-secondary" data-service="Videography and Content Production">Book Shoot</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Founders Unscripted (Video Production) -->
+          <article class="project-card glass-card gs-reveal" data-category="video" data-project-id="founders-unscripted">
+            <div class="project-media">
+              <img
+                src="assets/images/video-documentary.jpg"
+                alt="Founders Unscripted documentary interview studio frame"
+                loading="lazy"
+              />
+              <span class="project-badge badge-cyan">Video Production</span>
+              <div class="project-hover-overlay">
+                <button type="button" class="btn btn-sm btn-primary open-project-btn" data-project-id="founders-unscripted">
+                  Watch Breakdown
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Documentary Series</span>
+                <span>Multi-Cam</span>
+              </div>
+              <h3 class="project-title">Founders Unscripted</h3>
+              <p class="project-desc">
+                Intimate multi-camera documentary series spotlighting tech builders and creatives through sculpted studio lighting, story editing, and motion titles.
+              </p>
+              <div class="project-tech">
+                <span>Storytelling</span>
+                <span>Video Editing</span>
+                <span>Directing</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="project-link-btn open-project-btn" data-project-id="founders-unscripted">
+                  <span>Production Notes</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="#contact" class="project-link-secondary" data-service="Video Editing">Book Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Lumina 3D Studio (Creative Digital) -->
+          <article class="project-card glass-card gs-reveal" data-category="creative" data-project-id="lumina-3d">
+            <div class="project-media">
+              <img
+                src="assets/images/creative-3d.jpg"
+                alt="Lumina 3D Studio interactive WebGL brand showcase"
+                loading="lazy"
+              />
+              <span class="project-badge badge-violet">Creative Digital</span>
+              <div class="project-hover-overlay">
+                <button type="button" class="btn btn-sm btn-primary open-project-btn" data-project-id="lumina-3d">
+                  Explore Concept
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>3D Web Experience</span>
+                <span>WebGL</span>
+              </div>
+              <h3 class="project-title">Lumina 3D Studio</h3>
+              <p class="project-desc">
+                Futuristic interactive product launch experience blending real-time Three.js 3D geometry, GSAP scroll choreography, and glassmorphic UI.
+              </p>
+              <div class="project-tech">
+                <span>Three.js</span>
+                <span>GSAP</span>
+                <span>Motion Direction</span>
+              </div>
+              <div class="project-links">
+                <button type="button" class="project-link-btn open-project-btn" data-project-id="lumina-3d">
+                  <span>Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </button>
+                <a href="#contact" class="project-link-secondary" data-service="Digital Creative Solutions">Collaborate</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header centered gs-reveal">
+          <span class="section-eyebrow">04 / What I Offer</span>
+          <h2 class="section-title">Services Tailored for Modern Brands</h2>
+          <p class="section-subtitle">
+            From responsive web architecture to high-impact video production, every engagement is engineered for clarity, speed, and visual distinction.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card glass-card gs-reveal">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                  <line x1="8" y1="20" x2="16" y2="20"></line>
+                  <line x1="12" y1="18" x2="12" y2="20"></line>
+                </svg>
+              </div>
+              <span class="service-num">01</span>
+            </div>
+            <h3>Website Design and Development</h3>
+            <p>
+              Bespoke, conversion-focused websites designed from the ground up with clean interfaces, modern 3D motion, and scalable code.
+            </p>
+            <ul class="service-deliverables">
+              <li>Custom UI/UX &amp; visual direction</li>
+              <li>Interactive animations &amp; WebGL accents</li>
+              <li>SEO-structured semantic markup</li>
+            </ul>
+            <a href="#contact" class="service-cta" data-service="Website Design and Development">
+              Start a web project &rarr;
+            </a>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card glass-card gs-reveal">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="14" height="16" rx="2"></rect>
+                  <rect x="14" y="8" width="8" height="12" rx="1.5"></rect>
+                </svg>
+              </div>
+              <span class="service-num">02</span>
+            </div>
+            <h3>Responsive Website Development</h3>
+            <p>
+              Pixel-accurate, mobile-first web experiences engineered to look razor-sharp and load effortlessly across desktops, tablets, and phones.
+            </p>
+            <ul class="service-deliverables">
+              <li>Fluid breakpoints &amp; touch-friendly navigation</li>
+              <li>Core Web Vitals speed optimization</li>
+              <li>Cross-browser &amp; accessibility compliance</li>
+            </ul>
+            <a href="#contact" class="service-cta" data-service="Responsive Website Development">
+              Optimize your site &rarr;
+            </a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card glass-card gs-reveal">
+            <div class="service-top">
+              <div class="service-icon cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                  <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                  <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <span class="service-num">03</span>
+            </div>
+            <h3>Video Editing</h3>
+            <p>
+              Precision post-production that transforms raw footage into emotionally resonant, high-retention stories with clean pacing and color.
+            </p>
+            <ul class="service-deliverables">
+              <li>Narrative pacing &amp; rhythmic cuts</li>
+              <li>Cinematic color grading &amp; LUT styling</li>
+              <li>Audio mixing &amp; custom motion titles</li>
+            </ul>
+            <a href="#contact" class="service-cta" data-service="Video Editing">
+              Book post-production &rarr;
+            </a>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card glass-card gs-reveal">
+            <div class="service-top">
+              <div class="service-icon cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 7l-7 5 7 5V7z"></path>
+                  <rect x="1" y="5" width="15" height="14" rx="2"></rect>
+                </svg>
+              </div>
+              <span class="service-num">04</span>
+            </div>
+            <h3>Videography and Content Production</h3>
+            <p>
+              End-to-end filming and creative production for brand commercials, events, interviews, and social-first visual campaigns.
+            </p>
+            <ul class="service-deliverables">
+              <li>Concept scripting &amp; shot planning</li>
+              <li>4K stabilized camera &amp; lighting setup</li>
+              <li>Vertical &amp; widescreen deliverable packs</li>
+            </ul>
+            <a href="#contact" class="service-cta" data-service="Videography and Content Production">
+              Plan a production &rarr;
+            </a>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card service-card-wide glass-card gs-reveal">
+            <div class="service-top">
+              <div class="service-icon violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <span class="service-num">05</span>
+            </div>
+            <div class="service-wide-body">
+              <div>
+                <h3>Digital Creative Solutions</h3>
+                <p>
+                  Unified creative direction for startups, creators, and organizations that need their website, interactive 3D visuals, and launch films built as one cohesive brand experience.
+                </p>
+              </div>
+              <ul class="service-deliverables">
+                <li>Integrated web + video launch strategy</li>
+                <li>Interactive Three.js &amp; GSAP brand showcases</li>
+                <li>Consistent visual identity across all screens</li>
+              </ul>
+            </div>
+            <a href="#contact" class="service-cta" data-service="Digital Creative Solutions">
+              Explore a unified package &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-wrapper glass-card gs-reveal">
+          <!-- Left: CTA & Direct Contact Info -->
+          <div class="contact-info">
+            <span class="section-eyebrow">05 / Get In Touch</span>
+            <h2 class="contact-heading">Let&rsquo;s Create Something Extraordinary Together.</h2>
+            <p class="contact-lead">
+              Have a website to build, a story to film, or a digital brand launch in mind? Reach out and let&rsquo;s turn your vision into a standout experience.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method-card">
+                <div class="method-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="M22 6l-10 7L2 6"></path>
+                  </svg>
+                </div>
+                <div class="method-details">
+                  <span class="method-label">Email Address</span>
+                  <a href="mailto:muragwabenny@gmail.com" class="method-value">muragwabenny@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy="muragwabenny@gmail.com"
+                  aria-label="Copy email address"
+                  title="Copy email"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-method-card">
+                <div class="method-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div class="method-details">
+                  <span class="method-label">Phone / WhatsApp</span>
+                  <a href="tel:+254791304798" class="method-value">+254 791 304 798</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy="+254791304798"
+                  aria-label="Copy phone number"
+                  title="Copy phone number"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="social-block">
+              <span class="social-label">Connect Online</span>
+              <div class="social-links">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0.5C5.37 0.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.22.7.82.58C20.56 22.3 24 17.8 24 12.5 24 5.87 18.63 0.5 12 0.5z"></path>
+                  </svg>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                </a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M23.5 6.2a3.01 3.01 0 0 0-2.12-2.13C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.57A3.01 3.01 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3.01 3.01 0 0 0 2.12 2.13c1.88.57 9.38.57 9.38.57s7.5 0 9.38-.57a3.01 3.01 0 0 0 2.12-2.13A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"></path>
+                  </svg>
+                </a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X (Twitter)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="contact-form-panel">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="e.g. Alex Wanjiku" required />
+                  <span class="field-error" id="error-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" name="email" placeholder="alex@company.com" required />
+                  <span class="field-error" id="error-email"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-service">Service Needed</label>
+                <select id="contact-service" name="service" required>
+                  <option value="">Select a service...</option>
+                  <option value="Website Design and Development">Website Design and Development</option>
+                  <option value="Responsive Website Development">Responsive Website Development</option>
+                  <option value="Video Editing">Video Editing</option>
+                  <option value="Videography and Content Production">Videography and Content Production</option>
+                  <option value="Digital Creative Solutions">Digital Creative Solutions</option>
+                </select>
+                <span class="field-error" id="error-service"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Project Brief</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me about your goals, timeline, and what we are creating..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="submit-btn" class="btn btn-primary btn-lg btn-full">
+                  <span>Send Message</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </div>
+
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="brand-badge" aria-hidden="true">MB</span>
+        <div>
+          <p class="footer-name">MURAGWA BENJAMIN</p>
+          <p class="footer-tagline">Web Developer &amp; Videographer</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-right">
+        <p class="copyright">&copy; <span id="current-year">2026</span> Muragwa Benjamin. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span>Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card glass-card">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close project preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <div class="modal-meta-row">
+          <span id="modal-category" class="project-badge"></span>
+          <span id="modal-year" class="modal-year"></span>
+        </div>
+        <h3 id="modal-title" class="modal-title"></h3>
+        <p id="modal-summary" class="modal-summary"></p>
+
+        <div class="modal-details-grid">
+          <div class="modal-detail-box">
+            <h4>Challenge</h4>
+            <p id="modal-challenge"></p>
+          </div>
+          <div class="modal-detail-box">
+            <h4>Execution &amp; Impact</h4>
+            <p id="modal-solution"></p>
+          </div>
+        </div>
+
+        <div id="modal-tags" class="project-tech"></div>
+
+        <div class="modal-footer">
+          <a id="modal-inquire" href="#contact" class="btn btn-primary">Start a Similar Project</a>
+          <button type="button" id="modal-dismiss" class="btn btn-outline">Close Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Libraries: Three.js (UMD for file:// and HTTP compatibility) & GSAP + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- App Scripts -->
+  <script src="js/three-scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
